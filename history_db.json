@@ -1,5 +1,34 @@
 [
   {
+    "timestamp": "2026-12-01 09:36:21",
+    "status": "成功",
+    "category": "健保公告 & 法規公告",
+    "items_count": 1,
+    "attachments_count": 1,
+    "announcements": [
+      {
+        "category": "法規公告",
+        "title": "更正本署115年11月13日健保審字第1150058520公告附件之藥品給付規定9.69.免疫檢查點抑制劑(如atezolizumab；nivolumab；pembrolizumab；avelumab；ipilimumab；durvalumab；tremelimumab；cemiplimab；dostarlimab；tislelizumab製劑) 。",
+        "url": "https://www.nhi.gov.tw/ch/cp-20749-4435c-3258-1.html",
+        "content": "更正本署115年11月13日健保審字第1150058520公告附件之藥品給付規定9.69.免疫檢查點抑制劑(如atezolizumab；nivolumab；pembrolizumab；avelumab；ipilimumab；durvalumab；tremelimumab；cemiplimab；dostarlimab；tislelizumab製劑) 。 健保審字第1150673256號 全民健康保險法第41條暨全民健康保險藥物給付項目及支付標準。 一、更正旨揭公告附件之藥品給付規定9.69.免疫檢查點抑制劑2.(2).III.轉移性非鱗狀非小細胞肺癌第一線ipilimumab與nivolumab併用之pemetrexed文字，調整為「...或限ipilimumab與nivolumab及2個週期pemetrexed（限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos）...」。\n\n二、藥品給付規定修訂對照表如附件。",
+        "date": "115-11-30",
+        "attachments": [
+          {
+            "title": "pdf",
+            "file_name": "115-11-30_dl-104307-6ede59713d2d49fbb0e1acdffd2853fb-1.pdf",
+            "file_size": 160287,
+            "local_path": "C:\\shh_ai\\attachments\\115-11-30_dl-104307-6ede59713d2d49fbb0e1acdffd2853fb-1.pdf"
+          }
+        ],
+        "summary": "• <b>公文主旨</b>：更正本署115年11月13日健保審字第1150058520公告附件之藥品給付規定9.69.免疫檢查點抑制劑(如atezolizumab；nivolumab；pembrolizumab；avelumab；ipilimumab；durvalumab；tremelimumab；cemiplimab；dostarlimab；tislelizumab製劑) 。<br>\n• <b>發文字號</b>：健保審字第1150673256號<br>\n• <b>發文日期</b>：115-11-30<br>\n• <b>法規依據</b>：全民健康保險法第41條暨全民健康保險藥物給付項目及支付標準。<br>\n• <b>公告重點</b>：一、更正旨揭公告附件之藥品給付規定9.69.免疫檢查點抑制劑2.(2).III.轉移性非鱗狀非小細胞肺癌第一線ipilimumab與nivolumab併用之pemetrexed文字，調整為「...或限ipilimumab與nivolumab及2個週期pemetrexed（限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos）...」。 二、藥品給付規定修訂對照表如附件。",
+        "recommendations": [
+          "【藥劑部】立即檢視受影響藥品之院內現行採購合約價與常備庫存，與廠商協商進價或啟動學名藥替代以防藥價差虧損。",
+          "【資訊室 & 醫管處】預排 HIS 藥品檔生效新健保支付價格，確保門住診醫令即時更新。"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01 08:36:11",
     "status": "無新公告",
     "category": "健保公告 & 法規公告",
